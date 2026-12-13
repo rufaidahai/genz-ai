@@ -1,0 +1,10 @@
+{
+  "name": "GENZ AI – One AI. Infinite Intelligence.",
+  "short_name": "GENZ AI",
+  "description": "A multilingual multi-provider AI workspace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b18",
+  "theme_color": "#080b18",
+  "icons": []
+}
